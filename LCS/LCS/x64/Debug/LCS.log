@@ -1,0 +1,8 @@
+﻿  lcs.cpp
+C:\Users\kimmi\source\repos\LCS\LCS\lcs.cpp(31,17): warning C4267: '=': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\kimmi\source\repos\LCS\LCS\lcs.cpp(32,20): warning C4267: '=': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\kimmi\source\repos\LCS\LCS\lcs.cpp(106,44): warning C4267: '인수': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\kimmi\source\repos\LCS\LCS\lcs.cpp(106,34): warning C4267: '인수': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  main.cpp
+  코드를 생성하고 있습니다...
+  LCS.vcxproj -> C:\Users\kimmi\source\repos\LCS\x64\Debug\LCS.exe
