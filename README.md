@@ -130,7 +130,7 @@
 ## 📁 폴더 구조 예시
 
 ```
-├── Arithmetic/
+├── Algorithm/
 │   ├── stack.h / stack.cpp / main.cpp
 │
 ├── Polynomial/
